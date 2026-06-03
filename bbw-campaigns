@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Joseph Groszewski – Digital Campaigns Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0a0a;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #e60023;
+      color: white;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    h2 {
+      margin-top: 40px;
+      font-size: 26px;
+      color: #e60023;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .highlight {
+      background: #1a1a1a;
+      border-left: 5px solid #e60023;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Joseph Groszewski</h1>
+  <p>Digital campaigns and strategic communications</p>
+</header>
+
+<div class="container">
+
+  <h1>Digital campaigns portfolio</h1>
+
+  <div class="section">
+    <h2>Profile</h2>
+    <p>
+      I lead digital communications and campaigns that drive engagement, shape behaviour and support high-profile organisational priorities. My work focuses on building compelling, audience-led content and delivering integrated campaigns across social media, web and stakeholder channels.
+    </p>
+  </div>
+
+  <div class="section highlight">
+    <h2>Flagship example: leading high-impact public health campaigns</h2>
+
+    <p>
+      I led digital communications for large-scale NHS campaigns, including vaccination and public health activity across North East London, designed to engage diverse audiences and drive behavioural change.
+    </p>
+
+    <p>
+      I developed and delivered multi-channel campaigns across social media, digital advertising, websites and community partnerships, ensuring clear messaging and coordinated delivery across organisations.
+    </p>
+
+    <p>
+      Campaigns were targeted to specific audiences including faith communities and underserved groups, using tailored messaging, trusted voices and local partnerships to increase reach and trust.
+    </p>
+
+    <p>
+      I worked with partners including local authorities, community organisations, MPs and public figures to amplify messaging, build engagement and improve campaign impact.
+    </p>
+
+  </div>
+
+  <div class="section">
+    <h2>Digital campaign delivery</h2>
+    <p>
+      I plan and deliver campaigns across web, social media and email channels, producing engaging content including video, graphics and written materials. My work focuses on increasing reach, driving engagement and encouraging audiences to act.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Audience insight</h2>
+    <p>
+      I use analytics and audience insight to refine campaigns, improve performance and ensure content resonates with different audiences, adapting quickly to feedback and emerging trends.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Leadership</h2>
+    <p>
+      I lead digital delivery across teams and stakeholders, working in fast-paced environments and managing competing priorities. I combine strategic thinking with hands-on delivery to ensure campaigns are delivered at pace and with impact.
+    </p>
+  </div>
+
+</div>
+
+</body>
+</html>
